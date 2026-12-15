@@ -19,6 +19,7 @@ export PATH_MAPPING='
 # Deploy dependencies
 quick-sharun \
   /usr/lib/calf \
+  /usr/lib/lv2/mda.lv2 \
   /usr/bin/easyeffects  \
   /usr/lib/lv2/calf.lv2 \
   /usr/lib/libebur128.so* \
@@ -29,7 +30,6 @@ quick-sharun \
   /usr/lib/lv2/ZaMaximX2.lv2/  \
   /usr/lib/lv2/lsp-plugins.lv2/ \
   /usr/lib/libzita-convolver.so* \
-  /usr/lib/lv2/mda.lv2/Bandisto.so \
   /usr/lib/ladspa/libdeep_filter_ladspa.so \
   /usr/lib/libKirigamiFormsPrivateCards.so* \
   /usr/lib/lv2/lsp-plugins.lv2/para_equalizer_x32_ms.ttl 
