@@ -30,7 +30,10 @@ quick-sharun \
   /usr/lib/lv2/lsp-plugins.lv2/ \
   /usr/lib/libzita-convolver.so* \
   /usr/lib/lv2/mda.lv2/Bandisto.so \
+  /usr/lib/lv2/mda.lv2/Bandisto.ttl \
   /usr/lib/lv2/mda.lv2/manifest.ttl \
+  /usr/lib/lv2/mda.lv2/Loudness.so \
+  /usr/lib/lv2/mda.lv2/Loudness.ttl \
   /usr/lib/ladspa/libdeep_filter_ladspa.so \
   /usr/lib/libKirigamiFormsPrivateCards.so* \
   /usr/lib/lv2/lsp-plugins.lv2/para_equalizer_x32_ms.ttl 
